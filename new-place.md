@@ -7,7 +7,7 @@ the background color
 ### picture_name
 the name of the picture which is drawn at the place (file must be in the pictures folder)
 ### place_name
-the name of the place which is shown at the top of the screen wPlace functionsPlace functionshen you are at the place
+the name of the place which is shown at the top of the screen when you are at the place
 ### portals
 the table with the portals which are created from the `newPortal()` function
 ### npcs
